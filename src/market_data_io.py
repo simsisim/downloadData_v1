@@ -66,6 +66,21 @@ def read_ticker_csv(path):
     return pd.read_csv(path, index_col='Date')
 
 
+def _to_utc_index(index):
+    """
+    Vectorized utc=True parse of a Date index, tolerant of mixed formats.
+
+    pandas infers one format from the first element, so an index mixing
+    "2024-08-12 00:00:00" and "2024-08-12" (seen in shares/splits stores,
+    written by older merges) raises "time data ... doesn't match format".
+    Fast path first; format='mixed' (per-element, slower) only on failure.
+    """
+    try:
+        return pd.to_datetime(index, utc=True)
+    except ValueError:
+        return pd.to_datetime(index, utc=True, format='mixed')
+
+
 def safe_row_years(df):
     """
     Per-row calendar year, robust to the mixed-offset Date strings/Timestamps
@@ -80,7 +95,7 @@ def safe_row_years(df):
     """
     if df.empty:
         return []
-    return pd.to_datetime(df.index, utc=True).year.tolist()
+    return _to_utc_index(df.index).year.tolist()
 
 
 def _dedupe_sorted(df):
@@ -96,7 +111,7 @@ def _dedupe_sorted(df):
     # normalizes tz-naive/tz-aware timestamps onto a common basis.
     # Vectorized parse-then-argsort, not a per-element sort key (see
     # safe_row_years for why per-element pd.to_datetime() calls are ~50x slower).
-    keys = pd.to_datetime(df.index, utc=True)
+    keys = _to_utc_index(df.index)
     order = keys.argsort(kind='stable')
     df = df.iloc[order]
     return df[~pd.Index(keys[order]).duplicated(keep='last')]
@@ -153,7 +168,7 @@ def get_latest_date(folder, ticker):
 def safe_row_years_to_dates(df):
     if df.empty:
         return []
-    return pd.to_datetime(df.index, utc=True).date.tolist()
+    return _to_utc_index(df.index).date.tolist()
 
 
 def compute_gap_start_date(folder, tickers=None):
@@ -566,6 +581,11 @@ def _merge_and_write_series(existing_df, new_series, value_col, path):
     new_df = new_series.to_frame(value_col)
     combined = pd.concat([existing_df, new_df]) if not existing_df.empty else new_df
     combined = _dedupe_sorted(combined)
+    # Store a uniform tz-naive date index: concatenating disk rows (strings)
+    # with fresh Timestamps otherwise writes a mix of "YYYY-MM-DD" and
+    # "YYYY-MM-DD 00:00:00" rows. Rewriting also repairs older mixed files.
+    combined.index = _to_utc_index(combined.index).tz_localize(None).normalize()
+    combined.index.name = 'Date'
     _atomic_write_csv(combined, path)
 
 
@@ -611,7 +631,7 @@ def historical_market_cap(shares_folder, splits_folder, ticker, prices):
         return pd.Series(np.nan, index=prices.index, dtype='float64')
 
     shares = shares_df['SharesOutstanding'].astype(float).dropna()
-    shares.index = pd.to_datetime(shares.index, utc=True).tz_localize(None)
+    shares.index = _to_utc_index(shares.index).tz_localize(None)
     shares = shares.sort_index()
 
     # Last known raw share count on/before each date; NaN before the first known reading.
@@ -621,7 +641,7 @@ def historical_market_cap(shares_folder, splits_folder, ticker, prices):
     splits_df = load_splits(splits_folder, ticker)
     if not splits_df.empty:
         splits = splits_df['SplitRatio'].astype(float).dropna()
-        splits.index = pd.to_datetime(splits.index, utc=True).tz_localize(None)
+        splits.index = _to_utc_index(splits.index).tz_localize(None)
         splits = splits.sort_index()
         # factor(t) = product of every split ratio with split_date > t
         suffix_cumprod = splits.to_numpy()[::-1].cumprod()[::-1]
