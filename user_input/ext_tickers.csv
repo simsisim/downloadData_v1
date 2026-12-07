@@ -1,0 +1,580 @@
+ticker,name,reason
+ASML,ASML Holding NV,AI video group 2 / $DJUSSC
+TSM,Taiwan Semiconductor Mfg,AI video foundry / $DJUSSC
+ASX,ASE Technology Holding,AI video group 2 / $DJUSSC
+GDS,GDS Holdings,AI video group 5
+GOOGL,Alphabet Inc. Class A,AI video groups 8-9 (only GOOG was downloaded)
+SPOT,Spotify Technology,user request
+ASMIY,ASM International,$DJUSSC
+ATEYY,Advantest Corp.,$DJUSSC
+IFNNY,Infineon Technologies,$DJUSSC
+IMOS,ChipMOS Technologies,$DJUSSC
+STM,STMicroelectronics,$DJUSSC
+UMC,United Microelectronics,$DJUSSC
+CAJPY,Canon Inc.,$DJUSAI
+HTHIY,Hitachi Ltd.,$DJUSAI
+PHG,Koninklijke Philips,$DJUSAI
+SONY,Sony Group,$DJUSAI
+UEIC,Universal Electronics,$DJUSAI
+BELFB,Bel Fuse Class B,$DJUSEC
+CLS,Celestica Inc.,$DJUSEC
+KYOAY,Kyocera Corp.,$DJUSEC
+MRAAY,Murata Manufacturing,$DJUSEC
+TTDKY,TDK Corp.,$DJUSEC
+MT,ArcelorMittal,$DJUSST
+PKX,POSCO Holdings,$DJUSST
+TS,Tenaris SA,$DJUSST
+VALE,Vale S.A.,$DJUSST
+ANT,"Anthropic, PBC",StockCharts SCTR large - not in TV universe
+BRK-B,"Berkshire Hathaway, Inc.",StockCharts SCTR large - not in TV universe
+NVS,Novartis A G,StockCharts SCTR large - not in TV universe
+HSBC,HSBC Holdings PLC,StockCharts SCTR large - not in TV universe
+AZN,Astrazeneca PLC,StockCharts SCTR large - not in TV universe
+SHEL,Shell Plc,StockCharts SCTR large - not in TV universe
+RY,Royal Bank Of Canada,StockCharts SCTR large - not in TV universe
+TM,Toyota Motor Corp.,StockCharts SCTR large - not in TV universe
+SAP,SAP SE,StockCharts SCTR large - not in TV universe
+MUFG,Mitsubishi UFJ Financial Group Inc.,StockCharts SCTR large - not in TV universe
+TTE,TotalEnergies SE,StockCharts SCTR large - not in TV universe
+BHP,BHP Group Limited,StockCharts SCTR large - not in TV universe
+TD,Toronto Dominion Bank,StockCharts SCTR large - not in TV universe
+NVO,Novo Nordisk A S,StockCharts SCTR large - not in TV universe
+SAN,Banco Santander SA,StockCharts SCTR large - not in TV universe
+BUD,Anheuser-Busch InBev ADR,StockCharts SCTR large - not in TV universe
+ABBNY,ABB Ltd.,StockCharts SCTR large - not in TV universe
+SMFG,Sumitomo Mitsui Financial Group Inc.,StockCharts SCTR large - not in TV universe
+UBS,UBS AG,StockCharts SCTR large - not in TV universe
+UL,Unilever PLC,StockCharts SCTR large - not in TV universe
+HDB,HDFC Bank Ltd.,StockCharts SCTR large - not in TV universe
+BBVA,"Banco Bilbao Vizcaya Argentaria, SA",StockCharts SCTR large - not in TV universe
+RIO,Rio Tinto PLC,StockCharts SCTR large - not in TV universe
+BTI,British American Tobacco PLC,StockCharts SCTR large - not in TV universe
+IBN,Icici Bank Ltd.,StockCharts SCTR large - not in TV universe
+MFG,Mizuho Financial Group Inc.,StockCharts SCTR large - not in TV universe
+BP,BP Amoco PLC,StockCharts SCTR large - not in TV universe
+SNY,Sanofi SA,StockCharts SCTR large - not in TV universe
+BMO,Bank Of Montreal,StockCharts SCTR large - not in TV universe
+ENB,"Enbridge, Inc.",StockCharts SCTR large - not in TV universe
+PBR,Petroleo Brasileiro (Petrobras),StockCharts SCTR large - not in TV universe
+PBR-A,Petroleo Brasileiro SA,StockCharts SCTR large - not in TV universe
+BNS,The Bank of Nova Scotia,StockCharts SCTR large - not in TV universe
+GSK,GSK Plc,StockCharts SCTR large - not in TV universe
+CM,Canadian Imperial Bank Of Commerce,StockCharts SCTR large - not in TV universe
+EQNR,Equinor ASA,StockCharts SCTR large - not in TV universe
+CNQ,Canadian Natural Resources Ltd.,StockCharts SCTR large - not in TV universe
+AEM,Agnico Eagle Mines Ltd.,StockCharts SCTR large - not in TV universe
+ING,Ing Groep NV ADR,StockCharts SCTR large - not in TV universe
+NGG,National Grid Group,StockCharts SCTR large - not in TV universe
+IMO,Imperial Oil Ltd.,StockCharts SCTR large - not in TV universe
+CP,Canadian Pacific Kansas City Limited,StockCharts SCTR large - not in TV universe
+ITUB,Itau Unibanco Banco Multiplo SA,StockCharts SCTR large - not in TV universe
+E,ENI S.P.A.,StockCharts SCTR large - not in TV universe
+RACE,Ferrari NV,StockCharts SCTR large - not in TV universe
+CNI,Canadian National Rail Co.,StockCharts SCTR large - not in TV universe
+SU,"Suncor Energy, Inc.",StockCharts SCTR large - not in TV universe
+ARGX,Argenx SE,StockCharts SCTR large - not in TV universe
+AMX,America Movil S.A. de CV,StockCharts SCTR large - not in TV universe
+BCS,Barclays Plc,StockCharts SCTR large - not in TV universe
+MFC,Manulife Financial Corp.,StockCharts SCTR large - not in TV universe
+TAK,Takeda Pharmaceutical Co. Ltd.,StockCharts SCTR large - not in TV universe
+RELX,RELX PLC,StockCharts SCTR large - not in TV universe
+TRP,TC Energy Corp.,StockCharts SCTR large - not in TV universe
+NWG,NatWest Group Plc,StockCharts SCTR large - not in TV universe
+DB,Deutsche Bank AG,StockCharts SCTR large - not in TV universe
+B,Barrick Mining Corporation,StockCharts SCTR large - not in TV universe
+DEO,Diageo PLC,StockCharts SCTR large - not in TV universe
+WPM,Wheaton Precious Metals Corp.,StockCharts SCTR large - not in TV universe
+TEVA,Teva Pharmaceutical Industries Ltd.,StockCharts SCTR large - not in TV universe
+CVE,Cenovus Energy Inc.,StockCharts SCTR large - not in TV universe
+VMRK,Vivmark Residential,StockCharts SCTR large - not in TV universe
+INFY,Infosys Technologies Ltd.,StockCharts SCTR large - not in TV universe
+ONC,BeOne Medicines Ltd.,StockCharts SCTR large - not in TV universe
+FNV,Franco-Nevada Corp.,StockCharts SCTR large - not in TV universe
+WCN,"Waste Connections, Inc.",StockCharts SCTR large - not in TV universe
+TRI,Thomson Reuters Corp.,StockCharts SCTR large - not in TV universe
+ORANY,Orange,StockCharts SCTR large - not in TV universe
+HMC,Honda Motor Co. Ltd.,StockCharts SCTR large - not in TV universe
+FER,Ferrovial S.E.,StockCharts SCTR large - not in TV universe
+NOK,Nokia Corp.,StockCharts SCTR large - not in TV universe
+KB,"KB Financial Group, Inc.",StockCharts SCTR large - not in TV universe
+FMX,Fomento Econmico Mexicano SAB,StockCharts SCTR large - not in TV universe
+HEI-A,Heico Corp.,StockCharts SCTR large - not in TV universe
+HLN,Haleon Plc,StockCharts SCTR large - not in TV universe
+SLF,Sun Life Financial,StockCharts SCTR large - not in TV universe
+CHT,"Chunghwa Telecom Co., Ltd.",StockCharts SCTR large - not in TV universe
+WDS,Woodside Energy Group Ltd.,StockCharts SCTR large - not in TV universe
+IX,Orix Corp.,StockCharts SCTR large - not in TV universe
+ALC,"Alcon, Inc.",StockCharts SCTR large - not in TV universe
+FOXA,Fox Corporation,StockCharts SCTR large - not in TV universe
+VOD,Vodafone Group Public Limited Company,StockCharts SCTR large - not in TV universe
+SKYD,Paramount Skydance Corp.,StockCharts SCTR large - not in TV universe
+ERIC,Ericsson Telephone Co.,StockCharts SCTR large - not in TV universe
+ESLT,Elbit Systems Ltd.,StockCharts SCTR large - not in TV universe
+GMAB,Genmab A/S,StockCharts SCTR large - not in TV universe
+NTR,Nutrien Ltd.,StockCharts SCTR large - not in TV universe
+PUK,Prudential PLC,StockCharts SCTR large - not in TV universe
+FTS,Fortis Inc.,StockCharts SCTR large - not in TV universe
+GFI,Gold Fields Ltd.,StockCharts SCTR large - not in TV universe
+SHG,Shinhan Financial Group Co. Ltd.,StockCharts SCTR large - not in TV universe
+EC,Ecopetrol SA,StockCharts SCTR large - not in TV universe
+RYAAY,Ryanair Holdings PLC,StockCharts SCTR large - not in TV universe
+PBA,Pembina Pipeline Corp.,StockCharts SCTR large - not in TV universe
+CCJ,Cameco Corp.,StockCharts SCTR large - not in TV universe
+TCOM,Trip.com Group Limited,StockCharts SCTR large - not in TV universe
+FWONK,Formula One Group,StockCharts SCTR large - not in TV universe
+NMR,"Nomura Holdings, Inc.",StockCharts SCTR large - not in TV universe
+IHG,InterContinental Hotels Group PLC,StockCharts SCTR large - not in TV universe
+TECK,Teck Resources Ltd.,StockCharts SCTR large - not in TV universe
+AXIAY,AXIA Energia,StockCharts SCTR large - not in TV universe
+KGC,Kinross Gold Corp.,StockCharts SCTR large - not in TV universe
+BEKE,"KE Holdings, Inc.",StockCharts SCTR large - not in TV universe
+LEN-B,Lennar Corp.,StockCharts SCTR large - not in TV universe
+BCE,"BCE, Inc.",StockCharts SCTR large - not in TV universe
+VIV,Telefonica Brasil SA,StockCharts SCTR large - not in TV universe
+BCH,Banco de Chile,StockCharts SCTR large - not in TV universe
+RCI,"Rogers Communications, Inc.",StockCharts SCTR large - not in TV universe
+GFL,GFL Environmental Holdings Inc,StockCharts SCTR large - not in TV universe
+RBA,Ritchie Bros Auctioneers,StockCharts SCTR large - not in TV universe
+SBS,Companhia de Saneamento,StockCharts SCTR large - not in TV universe
+GIB,CGI Inc.,StockCharts SCTR large - not in TV universe
+HTHT,H World Group Limited,StockCharts SCTR large - not in TV universe
+MGA,Magna International Inc.,StockCharts SCTR large - not in TV universe
+EMA,Emera Inc.,StockCharts SCTR large - not in TV universe
+TME,Tencent Music Entertainment Group,StockCharts SCTR large - not in TV universe
+ZTO,ZTO Express (Cayman) Inc.,StockCharts SCTR large - not in TV universe
+TU,Telus Corp.,StockCharts SCTR large - not in TV universe
+NWSA,News Corp.,StockCharts SCTR large - not in TV universe
+CX,Cemex SA,StockCharts SCTR large - not in TV universe
+SQM,Sociedad Quimica Y Minera,StockCharts SCTR large - not in TV universe
+PAAS,Pan American Silver Corp.,StockCharts SCTR large - not in TV universe
+LOGI,Logitech Intl S.A.,StockCharts SCTR large - not in TV universe
+BF-B,Brown-Forman Corp. - Class B,StockCharts SCTR large - not in TV universe
+AEG,Aegon NV,StockCharts SCTR large - not in TV universe
+SNN,Smith and Nephew PLC,StockCharts SCTR large - not in TV universe
+MKC-V,"McCormick & Co., Inc.",StockCharts SCTR large - not in TV universe
+RDY,Dr. Reddy's Laboratories Ltd,StockCharts SCTR large - not in TV universe
+AGI,Alamos Gold Inc.,StockCharts SCTR large - not in TV universe
+MICC,Magnum Ice Cream Company N.V.,StockCharts SCTR large - not in TV universe
+RTO,Rentokil Initial plc,StockCharts SCTR large - not in TV universe
+SUZ,Suzano S.A.,StockCharts SCTR large - not in TV universe
+TLK,PTTelekom Indonesia,StockCharts SCTR large - not in TV universe
+LI,Li Auto Inc.,StockCharts SCTR large - not in TV universe
+FMS,Fresenius Medical Care Ag,StockCharts SCTR large - not in TV universe
+XPEV,"XPeng, Inc.",StockCharts SCTR large - not in TV universe
+SSL,Sasol Ltd.,StockCharts SCTR large - not in TV universe
+WPP,WPP Group PLC,StockCharts SCTR large - not in TV universe
+NICE,NICE Ltd.,StockCharts SCTR large - not in TV universe
+TCTZF,Tencent Holdings Ltd.,StockCharts SCTR mid - not in TV universe
+BYDDF,BYD Co. Ltd.,StockCharts SCTR mid - not in TV universe
+IDCBY,Industrial and Commercial Bank of China Ltd.,StockCharts SCTR mid - not in TV universe
+TCEHY,Tencent Holdings Ltd.,StockCharts SCTR mid - not in TV universe
+ACGBY,Agricultural Bank of China Limited,StockCharts SCTR mid - not in TV universe
+RHHBY,Roche Holding Ltd.,StockCharts SCTR mid - not in TV universe
+CICHY,China Construction Bank Corp. ADR,StockCharts SCTR mid - not in TV universe
+BACHY,Bank of China Ltd.,StockCharts SCTR mid - not in TV universe
+NSRGY,Nestle SA,StockCharts SCTR mid - not in TV universe
+LRLCY,L'Oreal SA,StockCharts SCTR mid - not in TV universe
+SIEGY,Siemens AG,StockCharts SCTR mid - not in TV universe
+LVMUY,LVMH Moet Hennessy Louis Vuitton,StockCharts SCTR mid - not in TV universe
+RYDAF,Royal Dutch Shell PLC,StockCharts SCTR mid - not in TV universe
+IDEXY,Industria de Diseno Textil SA,StockCharts SCTR mid - not in TV universe
+EADSY,Airbus SE,StockCharts SCTR mid - not in TV universe
+IBDRY,Iberdrola SA,StockCharts SCTR mid - not in TV universe
+FRCOY,Fast Retailing Co. Ltd.,StockCharts SCTR mid - not in TV universe
+DBSDY,DBS Group Holdings Ltd.,StockCharts SCTR mid - not in TV universe
+RYCEY,Rolls Royce Holdings plc,StockCharts SCTR mid - not in TV universe
+DTEGY,Deutsche Telekom Ag Ads,StockCharts SCTR mid - not in TV universe
+PNGAY,Ping An Insurance Co.,StockCharts SCTR mid - not in TV universe
+SFTBF,SoftBank Corp.,StockCharts SCTR mid - not in TV universe
+SFTBY,SoftBank Corp.,StockCharts SCTR mid - not in TV universe
+CFRUY,Compagnie Financiere Richemont SA,StockCharts SCTR mid - not in TV universe
+ZURVY,Zurich Insurance Group Ltd.,StockCharts SCTR mid - not in TV universe
+ISNPY,Intesa Sanpaolo,StockCharts SCTR mid - not in TV universe
+BNPQY,BNP Paribas SA,StockCharts SCTR mid - not in TV universe
+AXAHY,Axa,StockCharts SCTR mid - not in TV universe
+ITOCY,Itochu Corp.,StockCharts SCTR mid - not in TV universe
+AAGIY,AIA Group Ltd.,StockCharts SCTR mid - not in TV universe
+BYDDY,BYD Co. Ltd.,StockCharts SCTR mid - not in TV universe
+NTTYY,Nippon Telephone & Telegraph,StockCharts SCTR mid - not in TV universe
+MITSY,"Mitsui & Co., Ltd.",StockCharts SCTR mid - not in TV universe
+ANZGY,ANZ Group Holdings Limited ADS,StockCharts SCTR mid - not in TV universe
+NABZY,National Australia Bank,StockCharts SCTR mid - not in TV universe
+BAESY,BAE Systems Plc,StockCharts SCTR mid - not in TV universe
+GLNCY,Glencore plc,StockCharts SCTR mid - not in TV universe
+GLCNF,Glencore plc,StockCharts SCTR mid - not in TV universe
+NTDOY,Nintendo Co. Ltd.,StockCharts SCTR mid - not in TV universe
+ENGIY,ENGIE,StockCharts SCTR mid - not in TV universe
+DBOEY,Deutsche Boerse AG,StockCharts SCTR mid - not in TV universe
+SHECY,"Shin-Etsu Chemical Co., Ltd.",StockCharts SCTR mid - not in TV universe
+BAYRY,Bayer AG,StockCharts SCTR mid - not in TV universe
+EONGY,E.ON SE,StockCharts SCTR mid - not in TV universe
+SGAPY,Singapore Telecommunications Limited ADR,StockCharts SCTR mid - not in TV universe
+CRARY,Credit Agricole SA,StockCharts SCTR mid - not in TV universe
+SSREY,Swiss RE Ltd.,StockCharts SCTR mid - not in TV universe
+HEINY,Heineken NV,StockCharts SCTR mid - not in TV universe
+SCGLY,Societe Generale Group,StockCharts SCTR mid - not in TV universe
+WMMVY,Wal-Mart de Mexico SA,StockCharts SCTR mid - not in TV universe
+DANOY,Danone,StockCharts SCTR mid - not in TV universe
+BASFY,BASF SE,StockCharts SCTR mid - not in TV universe
+EBKDY,Erste Group Bank AG,StockCharts SCTR mid - not in TV universe
+AMKBY,AP Moeller-Maersk A/S,StockCharts SCTR mid - not in TV universe
+NGLOY,Anglo American plc,StockCharts SCTR mid - not in TV universe
+MSADY,"MS&AD Insurance Group Holdings, Inc.",StockCharts SCTR mid - not in TV universe
+TSCDY,Tesco PLC,StockCharts SCTR mid - not in TV universe
+RWEOY,RWE AG,StockCharts SCTR mid - not in TV universe
+CRZBY,Commerzbank AG,StockCharts SCTR mid - not in TV universe
+SCMWY,Swisscom AG,StockCharts SCTR mid - not in TV universe
+FRFHF,Fairfax Financial Holdings Ltd.,StockCharts SCTR mid - not in TV universe
+SSEZY,SSE plc,StockCharts SCTR mid - not in TV universe
+MBGAF,Mercedes Benz Group AG,StockCharts SCTR mid - not in TV universe
+TLGPY,Telstra Corp. Ltd.,StockCharts SCTR mid - not in TV universe
+DASTY,"Dassault Systemes, S.A.",StockCharts SCTR mid - not in TV universe
+REPYY,Repsol SA,StockCharts SCTR mid - not in TV universe
+BRDCY,Bridgestone Corp. ADR,StockCharts SCTR mid - not in TV universe
+ALPMY,"Astellas Pharma, Inc.",StockCharts SCTR mid - not in TV universe
+KMTUY,Komatsu Ltd.,StockCharts SCTR mid - not in TV universe
+CKHUY,CK Hutchison Holdings Ltd.,StockCharts SCTR mid - not in TV universe
+ADDYY,Adidas AG,StockCharts SCTR mid - not in TV universe
+SVNDY,"Seven & I Holdings Co., Ltd.",StockCharts SCTR mid - not in TV universe
+FANUY,Fanuc Corp.,StockCharts SCTR mid - not in TV universe
+NVZMY,Novonesis A/S,StockCharts SCTR mid - not in TV universe
+FINMY,Leonardo SPA,StockCharts SCTR mid - not in TV universe
+MITEY,"Mitsubishi Estate Co., Ltd.",StockCharts SCTR mid - not in TV universe
+DNZOY,Denso Corp. ADR,StockCharts SCTR mid - not in TV universe
+GBOOY,Grupo Financiero Banorte SA,StockCharts SCTR mid - not in TV universe
+SUTNY,Sumitomo Mitsui Trust Holdings Inc.,StockCharts SCTR mid - not in TV universe
+AVVIY,Aviva Plc,StockCharts SCTR mid - not in TV universe
+NPSNY,Naspers Ltd.,StockCharts SCTR mid - not in TV universe
+IMBBY,Imperial Brands PLC,StockCharts SCTR mid - not in TV universe
+FUJIY,Fujifilm Holdings Corp.,StockCharts SCTR mid - not in TV universe
+VEOEY,Veolia Environnement SA,StockCharts SCTR mid - not in TV universe
+CLPHY,CLP Holdings Ltd.,StockCharts SCTR mid - not in TV universe
+VWSYF,Vestas Wind Systems,StockCharts SCTR mid - not in TV universe
+VWDRY,Vestas Wind Systems,StockCharts SCTR mid - not in TV universe
+LNVGY,Lenovo Group Limited,StockCharts SCTR mid - not in TV universe
+ICAGY,International Consolidated Airlines Group SA ADR,StockCharts SCTR mid - not in TV universe
+KOF,"Coca Cola Femsa, SAB",StockCharts SCTR mid - not in TV universe
+MTNOY,MTN Group Ltd.,StockCharts SCTR mid - not in TV universe
+PPRUY,Kering ADR,StockCharts SCTR mid - not in TV universe
+BEP,Brookfield Renewable Partners LP,StockCharts SCTR mid - not in TV universe
+FNLPF,Fresnillo Plc,StockCharts SCTR mid - not in TV universe
+CIB,Bancolombia SA,StockCharts SCTR mid - not in TV universe
+CABGY,Carlsberg AS,StockCharts SCTR mid - not in TV universe
+TLSNY,TeliaSonera Aktiebolag,StockCharts SCTR mid - not in TV universe
+TELNY,Telenor ASA,StockCharts SCTR mid - not in TV universe
+DWAHY,"Daiwa House Industry Co., Ltd.",StockCharts SCTR mid - not in TV universe
+JMHLY,Jardine Matheson Holdings Ltd.,StockCharts SCTR mid - not in TV universe
+SOMLY,Secom Co Ltd.,StockCharts SCTR mid - not in TV universe
+WF,Woori Finance Holdings Co. Ltd.,StockCharts SCTR mid - not in TV universe
+KUBTY,Kubota Corp.,StockCharts SCTR mid - not in TV universe
+JBAXY,Julius Baer Group,StockCharts SCTR mid - not in TV universe
+FQVLF,First Quantum Minerals Ltd.,StockCharts SCTR mid - not in TV universe
+RYKKY,Ryohin Keikaku Co.,StockCharts SCTR mid - not in TV universe
+KNBWY,Kirin Holdings Company,StockCharts SCTR mid - not in TV universe
+YPF,YPF Sociedad Anonima,StockCharts SCTR mid - not in TV universe
+LUNMF,Lundin Mining Corp.,StockCharts SCTR mid - not in TV universe
+BSAC,Banco Santiago,StockCharts SCTR mid - not in TV universe
+NDEKY,Nitto Denko Corp.,StockCharts SCTR mid - not in TV universe
+PAC,Grupo Aeroportuario Del Pacifico SA de CV,StockCharts SCTR mid - not in TV universe
+EMBJ,Embraer Aircraft,StockCharts SCTR mid - not in TV universe
+NHYDY,Norsk Hydro AS,StockCharts SCTR mid - not in TV universe
+TIIAY,Telecom Italia Media SPA,StockCharts SCTR mid - not in TV universe
+JBSAY,JBS S.A. ADR,StockCharts SCTR mid - not in TV universe
+SKM,SKTelecom Co. Ltd.,StockCharts SCTR mid - not in TV universe
+MAKSY,Marks & Spencer Group Plc,StockCharts SCTR mid - not in TV universe
+UPMMY,UPM Kymmene Corp.,StockCharts SCTR mid - not in TV universe
+AKZOY,Akzo Nobel N.V.,StockCharts SCTR mid - not in TV universe
+MHGVY,Marine Harvest Group,StockCharts SCTR mid - not in TV universe
+TRYIY,"Toray Industries, Inc. ADR",StockCharts SCTR mid - not in TV universe
+KEP,Korea Electric Power Corp.,StockCharts SCTR mid - not in TV universe
+SOUHY,South32 Ltd.,StockCharts SCTR mid - not in TV universe
+FUJHY,Subaru Corp - ADR,StockCharts SCTR mid - not in TV universe
+OCPNY,Olympus Corp.,StockCharts SCTR mid - not in TV universe
+HMY,Harmony Gold Mining Co. Ltd.,StockCharts SCTR mid - not in TV universe
+DLAKY,Deutsche Lufthansa AG,StockCharts SCTR mid - not in TV universe
+SWGAY,Swatch Group AG,StockCharts SCTR mid - not in TV universe
+PSO,Pearson PLC,StockCharts SCTR mid - not in TV universe
+YARIY,Yara International ASA,StockCharts SCTR mid - not in TV universe
+LLYVK,Liberty Media Corp. - Ordinary Shares (New Liberty Live) Series C,StockCharts SCTR mid - not in TV universe
+SDXAY,Sodexo,StockCharts SCTR mid - not in TV universe
+JAPSY,Japan Airlines Co.,StockCharts SCTR mid - not in TV universe
+SNAP,Snap Inc.,StockCharts SCTR mid - not in TV universe
+ESALY,"Eisai Co., Ltd.",StockCharts SCTR mid - not in TV universe
+STN,Stantec Inc,StockCharts SCTR mid - not in TV universe
+CPYYY,Centrica Plc,StockCharts SCTR mid - not in TV universe
+ENLT,Enlight Renewable Energy Ltd.,StockCharts SCTR mid - not in TV universe
+TIMB,TIM S.A,StockCharts SCTR mid - not in TV universe
+IAG,IAMGOLD Corp.,StockCharts SCTR mid - not in TV universe
+MKTAY,Makita Corp.,StockCharts SCTR mid - not in TV universe
+CAE,"CAE, Inc.",StockCharts SCTR mid - not in TV universe
+PSHZF,Pershing Square Holdings Ltd.,StockCharts SCTR mid - not in TV universe
+IMPUY,Impala Platinum Holdings Ltd.,StockCharts SCTR mid - not in TV universe
+KT,KT Corp.,StockCharts SCTR mid - not in TV universe
+KGFHY,Kingfisher plc,StockCharts SCTR mid - not in TV universe
+SSMXY,Sysmex Corp.,StockCharts SCTR mid - not in TV universe
+HLTOY,Hellenic Telecommunicatio,StockCharts SCTR mid - not in TV universe
+HBM,Hudbay Minerals Inc.,StockCharts SCTR mid - not in TV universe
+ASR,"Grupo Aeroportuario del Sureste, SA",StockCharts SCTR mid - not in TV universe
+SEOAY,Stora Enso Oyj,StockCharts SCTR mid - not in TV universe
+DSGX,Descartes Systems Group Inc.,StockCharts SCTR mid - not in TV universe
+TFII,TFI International Inc.,StockCharts SCTR mid - not in TV universe
+GRFS,"Grifols, SA",StockCharts SCTR mid - not in TV universe
+MSGK,MSG Knickerbockers Corp.,StockCharts SCTR mid - not in TV universe
+EGO,Eldorado Gold Corp.,StockCharts SCTR mid - not in TV universe
+SOBO,South Bow Corp.,StockCharts SCTR mid - not in TV universe
+BTG,B2Gold Corp.,StockCharts SCTR mid - not in TV universe
+FSV,FirstService Corp.,StockCharts SCTR mid - not in TV universe
+PRMW,Primo Water Corporation,StockCharts SCTR mid - not in TV universe
+ASGLY,"Asahi Glass Co., Ltd.",StockCharts SCTR mid - not in TV universe
+ZG,"Zillow Group, Inc.",StockCharts SCTR mid - not in TV universe
+BB,BlackBerry Ltd.,StockCharts SCTR mid - not in TV universe
+RIOCF,Riocan Real Estate Investment Trust,StockCharts SCTR mid - not in TV universe
+HZN,Bright Horizon Energy Corp.,StockCharts SCTR mid - not in TV universe
+AG,First Majestic Silver Corp.,StockCharts SCTR mid - not in TV universe
+GIL,"Gildan Activewear, Inc.",StockCharts SCTR mid - not in TV universe
+TMICY,Trend Micro Inc.,StockCharts SCTR mid - not in TV universe
+BBUC,Brookfield Business Corp.,StockCharts SCTR mid - not in TV universe
+OR,OR Royalties Inc.,StockCharts SCTR mid - not in TV universe
+LNWO,Light & Wonder Inc.,StockCharts SCTR mid - not in TV universe
+GOFPY,Greek Organisation of Football Prognostics SA,StockCharts SCTR mid - not in TV universe
+TFPM,Triple Flag Precious Metals Corp.,StockCharts SCTR mid - not in TV universe
+UGP,Ultrapar Participacoes SA,StockCharts SCTR mid - not in TV universe
+RUSHB,"Rush Enterprises, Inc.",StockCharts SCTR mid - not in TV universe
+YASKY,YASKAWA Electric Corp.,StockCharts SCTR mid - not in TV universe
+BVN,Compania de Minas Buenaventura SA,StockCharts SCTR mid - not in TV universe
+SBSW,Sibanye Stillwater Ltd,StockCharts SCTR mid - not in TV universe
+BURBY,Burberry Group plc,StockCharts SCTR mid - not in TV universe
+OTEX,Open Text Corp.,StockCharts SCTR mid - not in TV universe
+OGC,OceanaGold Corp.,StockCharts SCTR mid - not in TV universe
+SEKEY,Seiko Epson Corp.,StockCharts SCTR mid - not in TV universe
+OMAB,Grupo Aeroportuario Del Centro Norte S.A.B. De C.V.,StockCharts SCTR mid - not in TV universe
+WFG,"West Fraser Timber Co., Ltd.",StockCharts SCTR mid - not in TV universe
+SOMMY,"Sumitomo Chemical Company, Ltd.",StockCharts SCTR mid - not in TV universe
+NXE,NexGen Energy Ltd.,StockCharts SCTR mid - not in TV universe
+MEOH,Methanex Corp.,StockCharts SCTR mid - not in TV universe
+GGAL,Grupo Financiero Galicia S.A. ADS,StockCharts SCTR mid - not in TV universe
+CMBT,Cmb.Tech NV,StockCharts SCTR mid - not in TV universe
+CIGI,Colliers International Group Inc.,StockCharts SCTR mid - not in TV universe
+HAFN,Hafnia Ltd.,StockCharts SCTR mid - not in TV universe
+DOO,BRP Inc.,StockCharts SCTR mid - not in TV universe
+MDA,MDA Space Ltd.,StockCharts SCTR mid - not in TV universe
+AQN,Algonquin Power & Utilities Corp.,StockCharts SCTR mid - not in TV universe
+TXCP,"Texas Capital Bancshares, Inc.",StockCharts SCTR mid - not in TV universe
+TAC,TransAlta Corp.,StockCharts SCTR mid - not in TV universe
+TXR,Torex Resources Inc.,StockCharts SCTR mid - not in TV universe
+CWEN,"Clearway Energy, Inc.",StockCharts SCTR mid - not in TV universe
+GEF-B,Greif Bros. Corp.,StockCharts SCTR mid - not in TV universe
+PAM,Pampa Energia SA,StockCharts SCTR mid - not in TV universe
+CGAU,Centerra Gold Inc.,StockCharts SCTR mid - not in TV universe
+ASAIY,Sendas Distribuidora S.A,StockCharts SCTR mid - not in TV universe
+MNSO,MINISO Group Holding Ltd.,StockCharts SCTR mid - not in TV universe
+IOVA,"Iovance Biotherapeutics, Inc.",StockCharts SCTR mid - not in TV universe
+BATRK,"Atlanta Braves Holdings, Inc.",StockCharts SCTR mid - not in TV universe
+BMA,Banco Macro SA,StockCharts SCTR mid - not in TV universe
+LBTYK,Liberty Global C,StockCharts SCTR mid - not in TV universe
+LBTYB,Liberty Global Ltd.,StockCharts SCTR mid - not in TV universe
+SKE,Skeena Resources Limited,StockCharts SCTR mid - not in TV universe
+AYA,Aya Gold & Silver Inc.,StockCharts SCTR mid - not in TV universe
+BHC,Bausch Health Cos. Inc.,StockCharts SCTR mid - not in TV universe
+PHI,PLDT Inc.,StockCharts SCTR mid - not in TV universe
+TRMD,Torm Plc,StockCharts SCTR mid - not in TV universe
+BWLP,BW LPG Ltd.,StockCharts SCTR mid - not in TV universe
+AAUC,Allied Gold Corp.,StockCharts SCTR mid - not in TV universe
+ARIS,Aris Mining Corp.,StockCharts SCTR mid - not in TV universe
+TGB,Trekor Metals Limited,StockCharts SCTR mid - not in TV universe
+SA,"Seabridge Gold, Inc.",StockCharts SCTR mid - not in TV universe
+CENTA,Central Garden & Pet Co.,StockCharts SCTR mid - not in TV universe
+SII,Sprott Inc.,StockCharts SCTR mid - not in TV universe
+ERO,Ero Copper Corp.,StockCharts SCTR mid - not in TV universe
+ZLAB,"Zai Lab, Ltd.",StockCharts SCTR mid - not in TV universe
+HCM,Hutchison China MediTech Ltd. ADS,StockCharts SCTR mid - not in TV universe
+FSM,Fortuna Mining Corp.,StockCharts SCTR mid - not in TV universe
+EKTAY,Elekta AB ADR,StockCharts SCTR mid - not in TV universe
+SVM,"Silvercorp Metals, Inc.",StockCharts SCTR mid - not in TV universe
+EFXT,Enerflex Ltd.,StockCharts SCTR mid - not in TV universe
+ALM,Almonty Industries Inc.,StockCharts SCTR mid - not in TV universe
+SPKKY,Spark New Zealand Ltd.,StockCharts SCTR mid - not in TV universe
+BRPHF,Galaxy Digital Holdings Ltd.,StockCharts SCTR mid - not in TV universe
+LKFT,Lakefront Biotherapeutics NV,StockCharts SCTR mid - not in TV universe
+UUUU,Energy Fuels Inc.,StockCharts SCTR mid - not in TV universe
+TOP,TOP Financial Group Ltd.,StockCharts SCTR mid - not in TV universe
+PPTA,Perpetua Resources Corp.,StockCharts SCTR mid - not in TV universe
+BGSI,Boyd Group Services Inc.,StockCharts SCTR mid - not in TV universe
+CCU,Companias Cervecerias,StockCharts SCTR mid - not in TV universe
+LU,Lufax Holding Ltd.,StockCharts SCTR mid - not in TV universe
+FITBI,Fifth Third Bancorp,StockCharts SCTR small - not in TV universe
+BDRBF,Bombardier Inc.,StockCharts SCTR small - not in TV universe
+NBGIF,National Bank Of Greece,StockCharts SCTR small - not in TV universe
+WCPRF,Whitecap Resources Inc.,StockCharts SCTR small - not in TV universe
+EMP,"Entergy Mississippi, Inc. First Mortgage Bonds",StockCharts SCTR small - not in TV universe
+LTM,LATAM Airlines Group SA,StockCharts SCTR small - not in TV universe
+EAI,"Entergy Arkansas, Inc. First Mortgage Bonds",StockCharts SCTR small - not in TV universe
+SUBCY,Subsea 7 SA,StockCharts SCTR small - not in TV universe
+MTRI,Mentari Therapeutics Inc.,StockCharts SCTR small - not in TV universe
+VIST,Vista Oil & Gas SAB,StockCharts SCTR small - not in TV universe
+TEO,Telecom Argentina,StockCharts SCTR small - not in TV universe
+AKO-B,Embotelladora Andina SA,StockCharts SCTR small - not in TV universe
+PEYUF,Peyto Exploration & Development Corp.,StockCharts SCTR small - not in TV universe
+TGS,Transportadora De Gas Sur,StockCharts SCTR small - not in TV universe
+DHCNL,Diversified Healthcare Trust,StockCharts SCTR small - not in TV universe
+EXK,Endeavour Silver Corp.,StockCharts SCTR small - not in TV universe
+NYAX,Nayax Ltd.,StockCharts SCTR small - not in TV universe
+MHLA,"Maiden Holdings, Ltd. 6.625% Notes due 2046",StockCharts SCTR small - not in TV universe
+GFR,Greenfire Resources Ltd.,StockCharts SCTR small - not in TV universe
+BBAR,Banco BBVA Argentina S.A.,StockCharts SCTR small - not in TV universe
+LILAK,Liberty Latin America Ltd. Class C,StockCharts SCTR small - not in TV universe
+DRD,DRDGOLD Ltd.,StockCharts SCTR small - not in TV universe
+HOS,"Hornbeck Offshore Services, Inc.",StockCharts SCTR small - not in TV universe
+CRCT,Cricut Inc.,StockCharts SCTR small - not in TV universe
+ATS,ATS Corp.,StockCharts SCTR small - not in TV universe
+DHCNI,Diversified Healthcare Trust,StockCharts SCTR small - not in TV universe
+MQ,Marqeta Inc.,StockCharts SCTR small - not in TV universe
+CEPU,Central Puerto S.A.,StockCharts SCTR small - not in TV universe
+VET,Vermilion Energy Inc.,StockCharts SCTR small - not in TV universe
+KRSA,Korsana Biosciences Inc.,StockCharts SCTR small - not in TV universe
+MESO,Mesoblast Ltd.,StockCharts SCTR small - not in TV universe
+SLSR,Solaris Resources Inc.,StockCharts SCTR small - not in TV universe
+IQMX,IQM Quantum Computers Oyj,StockCharts SCTR small - not in TV universe
+LSPD,"Lightspeed POS, Inc.",StockCharts SCTR small - not in TV universe
+DMC,Del Monte Corp.,StockCharts SCTR small - not in TV universe
+SECZ,Securitize Corp.,StockCharts SCTR small - not in TV universe
+PDS,Precision Drilling Corp.,StockCharts SCTR small - not in TV universe
+GLIBK,GCI Liberty Inc. - Ordinary Shares (GCI Group) Series C,StockCharts SCTR small - not in TV universe
+CPAC,Cementos Pacasmayo S.A.A.,StockCharts SCTR small - not in TV universe
+IRS,IRSA Inversiones y Representaciones SA,StockCharts SCTR small - not in TV universe
+VRMTF,Versamet Royalties Corp.,StockCharts SCTR small - not in TV universe
+FRNM,"Freenome, Inc.",StockCharts SCTR small - not in TV universe
+FSCO,FS Credit Opportunities Corp.,StockCharts SCTR small - not in TV universe
+CNL,Collective Mining Ltd.,StockCharts SCTR small - not in TV universe
+ELE,Elemental Royalty Corporation,StockCharts SCTR small - not in TV universe
+HYGV,FlexShares High Yield Value-Scored Bond Index Fund,StockCharts SCTR small - not in TV universe
+VLRS,Controladora Vuela Compania de Aviacion,StockCharts SCTR small - not in TV universe
+LOMA,Loma Negra Compania Industrial Argentina Sociedad Anonima ADS,StockCharts SCTR small - not in TV universe
+BMBL,Bumble Inc.,StockCharts SCTR small - not in TV universe
+MTA,Metalla Royalty & Streaming Ltd.,StockCharts SCTR small - not in TV universe
+VSTM,Verastem Inc.,StockCharts SCTR small - not in TV universe
+NABL,N-able Inc.,StockCharts SCTR small - not in TV universe
+TASK,TaskUs Inc.,StockCharts SCTR small - not in TV universe
+OBE,Obsidian Energy Ltd.,StockCharts SCTR small - not in TV universe
+SLMBP,SLM Corp.,StockCharts SCTR small - not in TV universe
+IRWD,Ironwood Pharmaceuticals Inc.,StockCharts SCTR small - not in TV universe
+CTKB,Cytek BioSciences Inc.,StockCharts SCTR small - not in TV universe
+GOOS,Canada Goose Holdings Inc.,StockCharts SCTR small - not in TV universe
+SVC,Service Properties Trust,StockCharts SCTR small - not in TV universe
+GRNT,Granite Ridge Resources Inc.,StockCharts SCTR small - not in TV universe
+DCBO,Docebo Inc.,StockCharts SCTR small - not in TV universe
+DGICB,Donegal Group Inc.,StockCharts SCTR small - not in TV universe
+OABI,"OmniAb, Inc.",StockCharts SCTR small - not in TV universe
+YEXT,"Yext, Inc.",StockCharts SCTR small - not in TV universe
+HSHP,Himalaya Shipping Ltd.,StockCharts SCTR small - not in TV universe
+VRSA,Versa Bancorp,StockCharts SCTR small - not in TV universe
+CRESY,Cresud S.A.C.I.F. y A.,StockCharts SCTR small - not in TV universe
+QUIT,"Achieve Life Sciences, Inc.",StockCharts SCTR small - not in TV universe
+SBC,SBC Medical Group Holdings Incorporated,StockCharts SCTR small - not in TV universe
+ACGP,"Associated Capital Group, Inc.",StockCharts SCTR small - not in TV universe
+EDN,Empresa Distribuidora Y Comercializadora Norte SA,StockCharts SCTR small - not in TV universe
+SCZM,Santacruz Silver Mining Ltd.,StockCharts SCTR small - not in TV universe
+AVZO,"Avenzo Therapeutics, Inc.",StockCharts SCTR small - not in TV universe
+BGIN,Bgin Blockchain Ltd.,StockCharts SCTR small - not in TV universe
+DBVT,DBV Technologies SA,StockCharts SCTR small - not in TV universe
+ISOU,IsoEnergy Ltd.,StockCharts SCTR small - not in TV universe
+MAKO,Mako Mining Corp.,StockCharts SCTR small - not in TV universe
+LOGC,ContextLogic Holdings Inc.,StockCharts SCTR small - not in TV universe
+OBIO,"Orchestra BioMed Holdings, Inc.",StockCharts SCTR small - not in TV universe
+GTN,"Gray Television, Inc.",StockCharts SCTR small - not in TV universe
+CRD-B,Crawford & Co.,StockCharts SCTR small - not in TV universe
+JSM,SLM Corp.,StockCharts SCTR small - not in TV universe
+IGR,ING Clarion Global Real Estate Income Fund,StockCharts SCTR small - not in TV universe
+TLS,Telos Corp.,StockCharts SCTR small - not in TV universe
+MTC,"MMTec, Inc.",StockCharts SCTR small - not in TV universe
+GAMI,Gamco Investors Inc.,StockCharts SCTR small - not in TV universe
+ASTL,Algoma Steel Group Inc.,StockCharts SCTR small - not in TV universe
+RCEL,Avita Medical Ltd.,StockCharts SCTR small - not in TV universe
+ZIP,ZipRecruiter Inc.,StockCharts SCTR small - not in TV universe
+VALN,Valneva SE,StockCharts SCTR small - not in TV universe
+ACCO,Acco Brands Corp.,StockCharts SCTR small - not in TV universe
+RMNI,"Rimini Street, Inc.",StockCharts SCTR small - not in TV universe
+MMT,MFS Multi Market Income Fund,StockCharts SCTR small - not in TV universe
+FOSL,"Fossil Group, Inc.",StockCharts SCTR small - not in TV universe
+PBAM,Private Bancorp of America Inc.,StockCharts SCTR small - not in TV universe
+PTLO,Portillos Inc.,StockCharts SCTR small - not in TV universe
+SPPP,Sprott Physical Platinum and Palladium Trust,StockCharts SCTR small - not in TV universe
+IRLA,IRulya Therapeutics Inc.,StockCharts SCTR small - not in TV universe
+POWR,iShares U.S. Power Infrastructure ETF,StockCharts SCTR small - not in TV universe
+EPRX,Eupraxia Pharmaceuticals Inc.,StockCharts SCTR small - not in TV universe
+FDG,American Century Focused Dynamic Growth ETF,StockCharts SCTR small - not in TV universe
+LAW,CS Disco Inc.,StockCharts SCTR small - not in TV universe
+BWAY,Brainsway Ltd.,StockCharts SCTR small - not in TV universe
+MTLS,Materialise NV,StockCharts SCTR small - not in TV universe
+CASK,Sempreon Inc.,StockCharts SCTR small - not in TV universe
+REAX,The Real Brokerage Inc.,StockCharts SCTR small - not in TV universe
+EMBC,Embecta Corp.,StockCharts SCTR small - not in TV universe
+YDES,YD Bio Limited,StockCharts SCTR small - not in TV universe
+CHSCO,CHS Inc.,StockCharts SCTR small - not in TV universe
+CHSCL,CHS Inc.,StockCharts SCTR small - not in TV universe
+CHSCN,CHS Inc.,StockCharts SCTR small - not in TV universe
+CHSCM,CHS Inc.,StockCharts SCTR small - not in TV universe
+IA,Innovative Solutions & Support Inc.,StockCharts SCTR small - not in TV universe
+ADUR,Aduro Clean Technologies Inc.,StockCharts SCTR small - not in TV universe
+AGEN,Agenus Inc.,StockCharts SCTR small - not in TV universe
+FDGX,First Digital Acquisition Corp Ltd.,StockCharts SCTR small - not in TV universe
+III,Information Services Group Inc.,StockCharts SCTR small - not in TV universe
+ALIT,Alight Inc.,StockCharts SCTR small - not in TV universe
+MIN,MFS Intermediate Income Fund,StockCharts SCTR small - not in TV universe
+VLOS,Velos Acquisition I Corp.,StockCharts SCTR small - not in TV universe
+PROF,Profound Medical Corp.,StockCharts SCTR small - not in TV universe
+TVE,Tennessee Valley Authorit,StockCharts SCTR small - not in TV universe
+DHY,Credit Suisse High Yield Bond Fund,StockCharts SCTR small - not in TV universe
+LAB,Standard BioTools Inc.,StockCharts SCTR small - not in TV universe
+NOA,North American Construction Group Ltd.,StockCharts SCTR small - not in TV universe
+XYF,X Financial,StockCharts SCTR small - not in TV universe
+DRUG,Bright Minds Biosciences Inc.,StockCharts SCTR small - not in TV universe
+VRA,Vera Bradley Inc.,StockCharts SCTR small - not in TV universe
+FCT,First Trust/Four Corners Senior Floating Rate Income Fund II,StockCharts SCTR small - not in TV universe
+TONT,Graf Global Corp.,StockCharts SCTR small - not in TV universe
+OBMT,"Opportunity Bankcorp, Inc.",StockCharts SCTR small - not in TV universe
+NSLR,Neostellar Capital Corp.,StockCharts SCTR small - not in TV universe
+YARW,Yarrow Bioscience Inc.,StockCharts SCTR small - not in TV universe
+BKSC,Bank of South Carolina Corp.,StockCharts SCTR small - not in TV universe
+TPZ,Tortoise Power & Energy Infrastructure Fund Inc.,StockCharts SCTR small - not in TV universe
+UFI,"Unifi, Inc.",StockCharts SCTR small - not in TV universe
+BGM,BGM Group Ltd,StockCharts SCTR small - not in TV universe
+JRSH,"Jerash Holdings (US), Inc.",StockCharts SCTR small - not in TV universe
+ENO,"Entergy New Orleans, Inc.",StockCharts SCTR small - not in TV universe
+ENHA,Enhanced Group Inc.,StockCharts SCTR small - not in TV universe
+BRCC,BRC Inc.,StockCharts SCTR small - not in TV universe
+MGF,MFS Government Markets Income Fund,StockCharts SCTR small - not in TV universe
+BYND,Beyond Meat Inc.,StockCharts SCTR small - not in TV universe
+SKIN,The Beauty Health Company,StockCharts SCTR small - not in TV universe
+GOSS,"Gossamer Bio, Inc.",StockCharts SCTR small - not in TV universe
+MYPS,"PLAYSTUDIOS, Inc.",StockCharts SCTR small - not in TV universe
+SLQT,SelectQuote Inc.,StockCharts SCTR small - not in TV universe
+FFBW,"FFBW, Inc.",StockCharts SCTR small - not in TV universe
+AIIO,Robo.ai Inc.,StockCharts SCTR small - not in TV universe
+RSF,RiverNorth Marketplace Lending Corporation,StockCharts SCTR small - not in TV universe
+HSON,Hudson Highland Group Inc.,StockCharts SCTR small - not in TV universe
+NXTC,"NextCure, Inc.",StockCharts SCTR small - not in TV universe
+JG,Aurora Mobile Ltd.,StockCharts SCTR small - not in TV universe
+WQEY,WISeQey Corp.,StockCharts SCTR small - not in TV universe
+CCG,Cheche Group Inc.,StockCharts SCTR small - not in TV universe
+RMTI,"Rockwell Medical Technologies, Inc.",StockCharts SCTR small - not in TV universe
+AEHL,Antelope Enterprise Holdings Limited,StockCharts SCTR small - not in TV universe
+OMEX,"Odyssey Marine Exploration, Inc.",StockCharts SCTR small - not in TV universe
+AMTD,"AMTD International, Inc.",StockCharts SCTR small - not in TV universe
+ARAY,Accuray Inc.,StockCharts SCTR small - not in TV universe
+CMCT,CIM Commercial Trust Corp.,StockCharts SCTR small - not in TV universe
+PMI,Picard Medical Inc.,StockCharts SCTR small - not in TV universe
+GIBO,GIBO Holdings Ltd.,StockCharts SCTR small - not in TV universe
+ATYR,"aTyr Pharma, Inc.",StockCharts SCTR small - not in TV universe
+TIME,Clockwise Capital Innovation ETF,StockCharts SCTR small - not in TV universe
+BOLT,Bolt Biotherapeutics Inc.,StockCharts SCTR small - not in TV universe
+GRTXD,Galera Therapeutics Inc.,StockCharts SCTR small - not in TV universe
+RMTX,"Remix Therapeutics, Inc.",StockCharts SCTR small - not in TV universe
+JSPR,"Jasper Therapeutics, Inc.",StockCharts SCTR small - not in TV universe
+NXTT,Next Technology Holding Inc.,StockCharts SCTR small - not in TV universe
+MPU,Mega Matrix Corp.,StockCharts SCTR small - not in TV universe
+LSTA,Lisata Therapeutics Inc.,StockCharts SCTR small - not in TV universe
+AEMD,Aethion Medical,StockCharts SCTR small - not in TV universe
+MBRX,"Moleculin Biotech, Inc.",StockCharts SCTR small - not in TV universe
+CYBN,Cybin Inc.,StockCharts SCTR small - not in TV universe
+JAGX,"Jaguar Health, Inc.",StockCharts SCTR small - not in TV universe

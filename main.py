@@ -171,6 +171,7 @@ Ticker choice values:
   6: Portfolio tickers
   7: ETF tickers
   8: Test tickers
+  9: Extra tickers (user_input/ext_tickers.csv — ADRs etc. not in TradingView universe)
   Use dash-separated for combinations: "1-2" (S&P 500 + NASDAQ 100)
         '''
     )
@@ -251,7 +252,7 @@ Ticker choice values:
     parser.add_argument('--batch-only', action='store_true', dest='batch_only',
                        help='Run batch pipeline only — disables slow YF, TW, and financial data pipelines')
     parser.add_argument('--batch-ticker-choice', type=str, dest='yf_batch_ticker_choice',
-                       help='Ticker group for batch only (0-8 or dash-separated e.g. 1-2); independent of --ticker-choice')
+                       help='Ticker group for batch only (0-9 or dash-separated e.g. 1-2); independent of --ticker-choice')
     parser.add_argument('--batch-universe', type=str, dest='yf_batch_universe',
                        help='Universe file in user_input/ for batch download (overrides CSV)')
     parser.add_argument('--end-date', type=str, dest='end_date',

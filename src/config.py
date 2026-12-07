@@ -142,7 +142,7 @@ def get_ticker_files():
     # Validate all group IDs
     for group_id in group_ids:
         if group_id not in group_files:
-            raise ValueError(f"Invalid group ID: {group_id}. Valid groups are 0-8.")
+            raise ValueError(f"Invalid group ID: {group_id}. Valid groups are 0-9.")
 
     # Combine files from all selected groups (remove duplicates)
     combined_files = []

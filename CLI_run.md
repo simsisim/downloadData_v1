@@ -12,6 +12,7 @@ Ticker choice values:
 - `6` Portfolio tickers
 - `7` ETF tickers
 - `8` Test tickers (quick smoke test)
+- `9` Extra tickers — `user_input/ext_tickers.csv` (ADRs/foreign listings etc. missing from the TradingView universe)
 - Combine with dash: `1-2` (S&P 500 + NASDAQ 100), `1-2-3`
 
 ---
@@ -367,7 +368,7 @@ only if the download exits without error; both write to the same log:
 
 ```bash
 cd /home/imagda/_invest2024/python/downloadData_v1 && \
-nohup systemd-run --user --scope -q -p CPUQuota=50% nice -n 19 env OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 bash -c 'python main.py --hist-data --daily --no-weekly --no-monthly --ticker-choice 5-0 --fin-data --no-fin-process && cd /home/imagda/_invest2024/python/dashboard-screener && python run_screeners.py' > logs/nohup_$(date +%Y%m%d_%H%M%S).out 2>&1 &
+nohup systemd-run --user --scope -q -p CPUQuota=50% nice -n 19 env OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 bash -c 'python main.py --hist-data --daily --no-weekly --no-monthly --ticker-choice 9-5-0 --fin-data --no-fin-process && cd /home/imagda/_invest2024/python/dashboard-screener && python run_screeners.py' > logs/nohup_$(date +%Y%m%d_%H%M%S).out 2>&1 &
 disown
 ```
 
@@ -434,7 +435,7 @@ ps aux | grep main.py        # confirm it's still running
 - Priority order: CLI args > preset > `user_data.csv`
 
 **Batch universe priority** (highest to lowest):
-1. `--batch-ticker-choice` — use a standard group (0–8); overrides everything
+1. `--batch-ticker-choice` — use a standard group (0–9); overrides everything
 2. `--batch-universe` / `YF_batch_universe` in CSV — use a custom file from `user_input/`
 3. slow-pipeline combined file — fallback when neither is set
 

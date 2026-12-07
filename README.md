@@ -6,7 +6,7 @@ A Python-based system for downloading and managing historical OHLCV market data.
 
 - **Three data pipelines**: slow YF (per-ticker), fast YF batch (`yf.download`), TradingView bulk files
 - **Multiple timeframes**: daily, weekly, monthly — independently configurable per pipeline
-- **Flexible universe selection**: ticker choice groups (0–8), custom universe files, or combined
+- **Flexible universe selection**: ticker choice groups (0–9), custom universe files, or combined
 - **CANSLIM financial metrics**: earnings, revenue, institutional data
 - **CLI-first**: all settings overridable from command line — no Python editing needed
 - **Colab-friendly**: same CLI flags work in notebooks via `!python main.py ...`
@@ -72,6 +72,7 @@ downloadData_v1/
 | `6` | Portfolio tickers |
 | `7` | ETF tickers |
 | `8` | Test tickers (quick smoke test) |
+| `9` | Extra tickers — `user_input/ext_tickers.csv` (ADRs/foreign listings etc. missing from the TradingView universe) |
 
 Combine with dash: `1-2` (S&P 500 + NASDAQ 100), `1-2-3`, etc.
 
@@ -111,7 +112,7 @@ All settings can be set in the CSV or overridden by CLI flags. CLI always wins.
 | `YF_daily_data` | TRUE | Download daily bars |
 | `YF_weekly_data` | TRUE | Download weekly bars |
 | `YF_monthly_data` | FALSE | Download monthly bars |
-| `ticker_choice` | 2 | Ticker group (0–8 or dash-separated) |
+| `ticker_choice` | 2 | Ticker group (0–9 or dash-separated) |
 
 ### Fast batch pipeline
 
@@ -180,7 +181,7 @@ Files named: `prices_1d_2026-06-09.csv`, `prices_1wk_2026-06-02.csv`, etc.
 | Flag | Effect |
 |---|---|
 | `--preset <name>` | Named preset: `quick_test` / `nasdaq_daily` / `sp500_full` / `nasdaq_sp500_daily` / `portfolio_only` / `full_canslim` |
-| `--ticker-choice <N>` | Ticker group for slow pipeline (0–8 or dash-separated) |
+| `--ticker-choice <N>` | Ticker group for slow pipeline (0–9 or dash-separated) |
 | `--hist-data` / `--no-hist-data` | Enable/disable slow YF pipeline |
 | `--daily` / `--no-daily` | Slow pipeline daily bars |
 | `--weekly` / `--no-weekly` | Slow pipeline weekly bars |

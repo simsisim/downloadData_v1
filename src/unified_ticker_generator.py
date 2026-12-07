@@ -51,7 +51,8 @@ class UnifiedTickerGenerator:
             5: [default_filenames[5]],
             6: [default_filenames[6]],
             7: [default_filenames[7]],
-            8: [default_filenames[8]]
+            8: [default_filenames[8]],
+            9: [default_filenames[9]]
         }
         
         # Choice mapping for TradingView universe mode: choice -> list of boolean column filters
@@ -177,7 +178,7 @@ class UnifiedTickerGenerator:
                 # Parse user choice to get individual choices
                 choice_str = str(user_choice).strip()
                 individual_choices = [int(id_str.strip()) for id_str in choice_str.split('-')]
-                special_file_choices = set(individual_choices) & {5, 6, 7, 8}  # Intersection with special choices
+                special_file_choices = set(individual_choices) & {5, 6, 7, 8, 9}  # Intersection with special choices
             except (ValueError, AttributeError):
                 pass
         
@@ -194,9 +195,9 @@ class UnifiedTickerGenerator:
             for file in file_list if file != 'tradingview_universe.csv'
         )
         
-        # Force individual file mode for special choices (5,6,7,8) even if TradingView universe exists
+        # Force individual file mode for special choices (5,6,7,8,9) even if TradingView universe exists
         if special_file_choices:
-            print("🔍 Special ticker files requested (indexes/portfolio/ETF/test)")
+            print("🔍 Special ticker files requested (indexes/portfolio/ETF/test/ext)")
             print("🎯 Using individual file mode for specialized tickers")
             self.mode = 'individual_files'
         elif universe_file.exists() or tickers_universe_file.exists():

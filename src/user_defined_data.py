@@ -83,7 +83,7 @@ class UserConfiguration:
 
     # Fast batch downloader (YF_batch)
     yf_batch_data: bool = False
-    yf_batch_ticker_choice: str = ""     # empty = use ticker_choice; set to override (0-8 or dash-separated)
+    yf_batch_ticker_choice: str = ""     # empty = use ticker_choice; set to override (0-9 or dash-separated)
     yf_batch_daily: bool = True
     yf_batch_weekly: bool = False
     yf_batch_monthly: bool = False
@@ -141,7 +141,8 @@ def _get_default_ticker_filenames() -> dict:
         5: 'indexes_tickers.csv',
         6: 'portofolio_tickers.csv',
         7: 'etf_tickers.csv',
-        8: 'test_tickers.csv'
+        8: 'test_tickers.csv',
+        9: 'ext_tickers.csv'
     }
 
 
@@ -150,7 +151,7 @@ def _read_ticker_filenames(file_path: str) -> dict:
     Parse ticker group filenames from comment lines in the CSV file.
     
     Looks for lines in format: # N: Description,filename,
-    where N is the group ID (0-8) and filename is the CSV filename.
+    where N is the group ID (0-9) and filename is the CSV filename.
     
     Returns dict mapping group_id -> filename
     """
@@ -174,7 +175,7 @@ def _read_ticker_filenames(file_path: str) -> dict:
                                 group_id = int(before_colon.replace('#', '').strip())
                                 # Get the filename (second column)
                                 filename = parts[1].strip()
-                                if filename and 0 <= group_id <= 8:
+                                if filename and 0 <= group_id <= 9:
                                     ticker_filenames[group_id] = filename
                             except (ValueError, IndexError):
                                 continue  # Skip invalid lines
@@ -302,10 +303,10 @@ def read_user_data(file_path: str = 'user_input/user_data.csv') -> UserConfigura
             # Parse ticker choice to validate format
             group_ids = [int(id_str.strip()) for id_str in str(config.ticker_choice).split('-')]
             
-            # Validate all group IDs are in range 0-8
+            # Validate all group IDs are in range 0-9
             for group_id in group_ids:
-                if not (0 <= group_id <= 8):
-                    raise ValueError(f"Group ID {group_id} not in valid range 0-8")
+                if not (0 <= group_id <= 9):
+                    raise ValueError(f"Group ID {group_id} not in valid range 0-9")
                     
         except (ValueError, AttributeError):
             print(f"Warning: ticker_choice '{config.ticker_choice}' is invalid. Using default ('2').")

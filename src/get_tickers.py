@@ -230,7 +230,7 @@ class TickerRetriever:
                     if file not in combined_files:
                         combined_files.append(file)
             else:
-                print(f"Warning: Invalid group ID: {group_id}. Valid groups are 0-8.")
+                print(f"Warning: Invalid group ID: {group_id}. Valid groups are 0-9.")
 
         return combined_files
 
